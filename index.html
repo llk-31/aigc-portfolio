@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>张云睿 · AIGC 视觉作品集</title>
-<meta name="description" content="张云睿｜数字媒体技术 2027 届本科生。六个项目、五支短片、十九帧静帧：游戏概念 PV、品牌广告、书籍装帧与角色设定。">
+<meta name="description" content="张云睿｜数字媒体技术 2027 届本科生。七个项目、六支短片、二十二帧静帧：游戏概念 PV、品牌广告、书籍装帧与角色设定。">
 <link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
 <link rel="alternate" href="assets/zero-film.mp4" type="video/mp4">
@@ -114,6 +114,7 @@ background:radial-gradient(58% 52% at 74% 46%,rgba(58,86,138,.20),rgba(7,7,9,0) 
 .work--land .work-media{aspect-ratio:4/3}
 .work--port .work-media{aspect-ratio:3/4}
 .work--wide .work-media{aspect-ratio:16/7}
+.work--cine .work-media{aspect-ratio:16/9}
 .work-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,9,0) 52%,rgba(7,7,9,.42) 100%);opacity:0;transition:opacity .6s var(--ease);pointer-events:none}
 .work:hover .work-media img,.work:focus-visible .work-media img{transform:scale(1.045)}
 .work:hover .work-media::after{opacity:1}
@@ -256,6 +257,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
   .work--feature,.work--wide{grid-column:span 1}
   .work--wide .work-media{aspect-ratio:4/3}
   .work--port .work-media{aspect-ratio:4/5}
+  .work--cine .work-media{aspect-ratio:16/10}
   .work-meta{flex-direction:column;gap:4px}
   .wm-cat{white-space:normal}
   .nav .en{display:none}
@@ -303,11 +305,11 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
   <div class="hero-copy">
     <p class="eyebrow">张云睿 — AIGC Visual Portfolio 2026</p>
     <h1><span>以模型为笔，</span><span class="accentline">向想象取景。</span></h1>
-    <p class="hero-lede">六个项目，五支短片，十九帧静帧。从永夜降临的冰蓝色星球，到一瓶牛奶的清晨——记录生成式影像在叙事与商业之间能走多远。</p>
+    <p class="hero-lede">七个项目，六支短片，二十二帧静帧。从永夜降临的冰蓝色星球，到一瓶牛奶的清晨——记录生成式影像在叙事与商业之间能走多远。</p>
     <div class="stats">
-      <div class="stat"><b>06</b><span>项目 Projects</span></div>
-      <div class="stat"><b>05</b><span>成片 Films</span></div>
-      <div class="stat"><b>19</b><span>静帧 Stills</span></div>
+      <div class="stat"><b>07</b><span>项目 Projects</span></div>
+      <div class="stat"><b>06</b><span>成片 Films</span></div>
+      <div class="stat"><b>22</b><span>静帧 Stills</span></div>
     </div>
   </div>
   <div class="hero-visual" data-reveal>
@@ -333,7 +335,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
       <p class="label">Selected Works</p>
       <h2>精选作品</h2>
     </div>
-    <p class="sec-note">六个方向，同一套方法：先把视觉规则立住，再让模型在规则里反复取样。</p>
+    <p class="sec-note">六个方向、七组作品，同一套方法：先把视觉规则立住，再让模型在规则里反复取样。</p>
   </div>
 
   <div class="works">
@@ -377,11 +379,19 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
       </div>
     </button>
 
-    <button class="work work--wide" type="button" data-open="bread" aria-label="查看项目：奶油面包广告">
+    <button class="work work--cine" type="button" data-open="bread" aria-label="查看项目：奶油面包广告">
       <figure class="work-media"><img src="assets/bread-exploded.jpg" alt="奶油面包撕开的分解特写" loading="lazy"><span class="viewtag">View project <b>↗</b></span></figure>
       <div class="work-meta">
         <div class="wm-left"><span class="idx">06</span><h3>奶油面包 · 撕开的瞬间</h3></div>
         <p class="wm-cat">Food Film · 13s</p>
+      </div>
+    </button>
+
+    <button class="work work--cine" type="button" data-open="childhood" aria-label="查看项目：香香小菜 记忆里的童年">
+      <figure class="work-media"><img src="assets/childhood-poster.jpg" alt="香香小菜广告红油特写" loading="lazy"><span class="viewtag">View project <b>↗</b></span></figure>
+      <div class="work-meta">
+        <div class="wm-left"><span class="idx">07</span><h3>香香小菜 · 记忆里的童年</h3></div>
+        <p class="wm-cat">Snack Commercial · 15s</p>
       </div>
     </button>
   </div>
@@ -448,7 +458,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
   <div class="viewer-scroll" id="viewerScroll">
 
     <!-- ===== 项目 01 零号纪元 ===== -->
-    <section class="panel" id="p-zero" data-idx="01 / 06" data-title="零号纪元：最后的觉醒" data-next="book">
+    <section class="panel" id="p-zero" data-idx="01 / 07" data-title="零号纪元：最后的觉醒" data-next="book">
       <header class="p-head">
         <p class="label">Project 01 — Game Concept PV</p>
         <h2>零号纪元<br>最后的觉醒</h2>
@@ -526,7 +536,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
     </section>
 
     <!-- ===== 项目 02 书籍装帧 ===== -->
-    <section class="panel" id="p-book" data-idx="02 / 06" data-title="中国古代物理成就 · 漫画版" data-next="milk">
+    <section class="panel" id="p-book" data-idx="02 / 07" data-title="中国古代物理成就 · 漫画版" data-next="milk">
       <header class="p-head">
         <p class="label">Project 02 — Book Cover Design</p>
         <h2>一看就懂的<br>中国古代物理成就</h2>
@@ -578,7 +588,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
     </section>
 
     <!-- ===== 项目 03 牛奶 ===== -->
-    <section class="panel" id="p-milk" data-idx="03 / 06" data-title="有机牛奶 · 15 秒广告" data-next="perfume">
+    <section class="panel" id="p-milk" data-idx="03 / 07" data-title="有机牛奶 · 15 秒广告" data-next="perfume">
       <header class="p-head">
         <p class="label">Project 03 — Dairy Commercial</p>
         <h2>有机牛奶<br>低脂的清晨</h2>
@@ -629,7 +639,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
     </section>
 
     <!-- ===== 项目 04 香水 ===== -->
-    <section class="panel" id="p-perfume" data-idx="04 / 06" data-title="NOIRÉ · ÉCLAT NOIR" data-next="phone">
+    <section class="panel" id="p-perfume" data-idx="04 / 07" data-title="NOIRÉ · ÉCLAT NOIR" data-next="phone">
       <header class="p-head">
         <p class="label">Project 04 — Luxury Fragrance Film</p>
         <h2>NOIRÉ<br>ÉCLAT NOIR</h2>
@@ -706,7 +716,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
     </section>
 
     <!-- ===== 项目 05 手机 ===== -->
-    <section class="panel" id="p-phone" data-idx="05 / 06" data-title="冰川蓝 · 手机概念广告" data-next="bread">
+    <section class="panel" id="p-phone" data-idx="05 / 07" data-title="冰川蓝 · 手机概念广告" data-next="bread">
       <header class="p-head">
         <p class="label">Project 05 — 3C Product Film</p>
         <h2>冰川蓝<br>手机概念广告</h2>
@@ -758,7 +768,7 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
     </section>
 
     <!-- ===== 项目 06 面包 ===== -->
-    <section class="panel" id="p-bread" data-idx="06 / 06" data-title="奶油面包 · 撕开的瞬间" data-next="zero">
+    <section class="panel" id="p-bread" data-idx="06 / 07" data-title="奶油面包 · 撕开的瞬间" data-next="childhood">
       <header class="p-head">
         <p class="label">Project 06 — Food Film</p>
         <h2>奶油面包<br>撕开的瞬间</h2>
@@ -804,6 +814,59 @@ background:linear-gradient(180deg,rgba(7,7,9,.96) 0%,rgba(7,7,9,.7) 70%,rgba(7,7
         <figure><img class="zoom" src="assets/bread-character.jpg" alt="模特三视图" loading="lazy"><figcaption><b>角色</b> 米色西装三视图 · 正 / 侧 / 背</figcaption></figure>
         <figure><img class="zoom" src="assets/bread-bg1.jpg" alt="场景背景 01" loading="lazy"><figcaption><b>场景 01</b> 柔光背景与台面</figcaption></figure>
         <figure><img class="zoom" src="assets/bread-bg2.jpg" alt="场景背景 02" loading="lazy"><figcaption><b>场景 02</b> 备用背景与光位</figcaption></figure>
+      </div>
+
+      <div class="pnav">
+        <button type="button" data-open="childhood"><span class="nlabel">下一个项目 / Next</span><span class="ntitle">07 香香小菜 · 记忆里的童年</span></button>
+        <button class="pgohome" type="button" data-close>返回全部作品</button>
+      </div>
+    </section>
+
+    <!-- ===== 项目 07 香香小菜 ===== -->
+    <section class="panel" id="p-childhood" data-idx="07 / 07" data-title="香香小菜 · 记忆里的童年" data-next="zero">
+      <header class="p-head">
+        <p class="label">Project 07 — Snack Commercial</p>
+        <h2>香香小菜<br>记忆里的童年</h2>
+        <p class="p-lede">辣条的香、车间里的白、放学路上的一口咸辣。</p>
+        <dl class="p-specs">
+          <div><dt>类型</dt><dd>零食品牌 15 秒广告</dd></div>
+          <div><dt>时长</dt><dd>15 秒成片 · 1280 × 704</dd></div>
+          <div><dt>结构</dt><dd>产品特写 → 生产段落 → 童年记忆收尾</dd></div>
+          <div><dt>视觉</dt><dd>红油暖调 · 冷白车间 · 桌面静物</dd></div>
+        </dl>
+      </header>
+
+      <div class="p-media">
+        <div class="media-frame">
+          <video preload="none" playsinline poster="assets/childhood-poster.jpg" aria-label="香香小菜广告成片">
+            <source src="assets/childhood-film.mp4" type="video/mp4">
+          </video>
+          <button class="play" type="button"><i>▶</i><span>播放成片 · 15s</span></button>
+        </div>
+        <p class="media-cap">成片 / 15s / 30fps / 网页版 720p</p>
+      </div>
+
+      <div class="p-body">
+        <div class="p-text">
+          <p>一支给辣条写的十五秒短片。开场用红油浇下的特写把味觉先推到镜头前，随后切进冷白的洁净车间，让「怎么做出来的」成为第二层信息，最后落回摆着橘子与薄荷的桌面，把产品接回“记忆里的童年”这句标题。</p>
+          <p>三段画面的色温刻意对立：红油与酱色偏暖，车间偏冷，收尾回到暖调的桌面静物。冷暖来回之间，安全感和食欲被同时说清楚，也避免整支片子的调性过于单一。</p>
+        </div>
+        <aside class="p-aside">
+          <h4>镜头结构</h4>
+          <ul>
+            <li>开场 · 红油浇落特写</li>
+            <li>中段 · 洁净车间与流水线</li>
+            <li>收尾 · 桌面静物与标题</li>
+            <li>调色 · 暖 — 冷 — 暖</li>
+          </ul>
+        </aside>
+      </div>
+
+      <h3 class="p-sub">静帧 / Stills</h3>
+      <div class="pgal">
+        <figure class="full"><img class="zoom" src="assets/childhood-poster.jpg" alt="红油浇在辣条上的特写" loading="lazy"><figcaption><b>主视觉</b> 红油浇落 · 酱色与油光的近景</figcaption></figure>
+        <figure><img class="zoom" src="assets/childhood-still1.jpg" alt="洁净车间段落" loading="lazy"><figcaption><b>车间</b> 冷白洁净间 · 流水线与机械臂</figcaption></figure>
+        <figure><img class="zoom" src="assets/childhood-still2.jpg" alt="桌面产品静物" loading="lazy"><figcaption><b>收尾</b> 桌面静物 · 橘子、薄荷与两袋包装</figcaption></figure>
       </div>
 
       <div class="pnav">
